@@ -1,0 +1,23 @@
+{
+  "name": "practice-readline-sync-farheen-ma",
+  "version": "1.0.0",
+  "description": "",
+  "main": "readlinetest.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Farheen0906/practice-readline-sync-Farheen-MA.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Farheen0906/practice-readline-sync-Farheen-MA/issues"
+  },
+  "homepage": "https://github.com/Farheen0906/practice-readline-sync-Farheen-MA#readme",
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  }
+}
